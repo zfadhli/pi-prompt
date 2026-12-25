@@ -1,0 +1,22 @@
+{
+  "name": "pi-prompt",
+  "version": "1.4.0",
+  "description": "Bundles the Sharpen skill for Pi: rewrites rough requests into execution-ready prompts.",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "sharpen",
+    "prompt",
+    "prompt-engineering"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  },
+  "files": [
+    "skills",
+    "LICENSE",
+    "README.md"
+  ]
+}
