@@ -27,11 +27,33 @@ pi install ./pi-prompt
 
 ## Usage
 
-Explicit invocation:
+### `/prompt <rough prompt>`
+
+The bundled extension command sharpens a rough prompt with the active model and
+lets you review the result before it can be sent:
+
+```sh
+/prompt fix the thing where tests hang sometimes on CI
+```
+
+Flow:
+
+1. A bordered loader shows generation progress and can be aborted.
+2. The sharpened prompt (extracted from the model's fenced code block) opens in
+   the editor overlay. Press `Ctrl+G` to edit it in your external editor.
+3. Accepting the edit places the text into the main composer for review;
+   `Enter` sends it. Cancelling the editor (or an empty result) sends nothing.
+
+Running `/prompt` with no argument shows `Usage: /prompt <rough prompt>`.
+
+### Explicit skill invocation
 
 ```sh
 /skill:sharpen <request>
 ```
+
+Still available: the model applies the Sharpen skill in the conversation
+instead of the extension pipeline above.
 
 The model also invokes the skill automatically when the skill description matches the task.
 
