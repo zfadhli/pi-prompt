@@ -1,6 +1,6 @@
 # pi-prompt
 
-Pi package that bundles the [Sharpen](https://github.com/sazzadurrahmaan/sharpen) Agent Skill. Sharpen rewrites rough, rambling, or vague requests into concise, execution-ready prompts for AI agents.
+Pi package that adds the `/prompt` command. It rewrites rough, rambling, or vague requests into concise, execution-ready prompts for AI agents, using the bundled upstream [Sharpen](https://github.com/sazzadurrahmaan/sharpen) instructions as internal assets.
 
 ## Upstream
 
@@ -9,7 +9,7 @@ Pi package that bundles the [Sharpen](https://github.com/sazzadurrahmaan/sharpen
 - Upstream version: 1.4.0
 - Pinned commit: `2822de847a0c43c2dfc4e41f8c937d1f10bb1f28`
 
-Skill files under `skills/pi-prompt-sharpen/` come from that commit: the upstream body, references, and license remain unchanged, while the frontmatter `name` is set to `pi-prompt-sharpen` to avoid colliding with an existing `sharpen` skill.
+Files under `skills/pi-prompt-sharpen/` come from that commit: the upstream body, references, and license are unchanged, while the internal asset frontmatter `name` is `pi-prompt-sharpen`. These assets are not registered as a Pi skill; the extension reads them as internal files.
 
 ## Install
 
@@ -46,18 +46,8 @@ Flow:
 
 Running `/prompt` with no argument shows `Usage: /prompt <rough prompt>`.
 
-### Explicit skill invocation
-
-```sh
-/skill:pi-prompt-sharpen <request>
-```
-
-Still available: the model applies the Sharpen skill in the conversation
-instead of the extension pipeline above.
-
-The model also invokes the skill automatically when the skill description matches the task.
-
-The skill instructs the model to read its `references/` files relative to the skill directory (`skills/pi-prompt-sharpen/references/`), so keep the package layout intact after install.
+The extension loads the bundled `skills/pi-prompt-sharpen/` assets internally.
+`/prompt` is the only Pi command surface this package exposes.
 
 ## License
 

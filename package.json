@@ -1,7 +1,7 @@
 {
   "name": "pi-prompt",
   "version": "1.4.0",
-  "description": "Bundles the Sharpen skill for Pi: rewrites rough requests into execution-ready prompts.",
+  "description": "Adds the /prompt command to Pi: rewrites rough requests into execution-ready prompts.",
   "license": "MIT",
   "type": "module",
   "keywords": [
@@ -17,9 +17,6 @@
     "test": "node --test tests/*.test.ts"
   },
   "pi": {
-    "skills": [
-      "./skills"
-    ],
     "extensions": [
       "./extensions/prompt.ts"
     ]
