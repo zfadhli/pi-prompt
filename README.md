@@ -9,7 +9,7 @@ Pi package that bundles the [Sharpen](https://github.com/sazzadurrahmaan/sharpen
 - Upstream version: 1.4.0
 - Pinned commit: `2822de847a0c43c2dfc4e41f8c937d1f10bb1f28`
 
-Skill files under `skills/sharpen/` are copied byte-identical from that commit and not modified here.
+Skill files under `skills/pi-prompt-sharpen/` come from that commit: the upstream body, references, and license remain unchanged, while the frontmatter `name` is set to `pi-prompt-sharpen` to avoid colliding with an existing `sharpen` skill.
 
 ## Install
 
@@ -49,7 +49,7 @@ Running `/prompt` with no argument shows `Usage: /prompt <rough prompt>`.
 ### Explicit skill invocation
 
 ```sh
-/skill:sharpen <request>
+/skill:pi-prompt-sharpen <request>
 ```
 
 Still available: the model applies the Sharpen skill in the conversation
@@ -57,7 +57,7 @@ instead of the extension pipeline above.
 
 The model also invokes the skill automatically when the skill description matches the task.
 
-The skill instructs the model to read its `references/` files relative to the skill directory (`skills/sharpen/references/`), so keep the package layout intact after install.
+The skill instructs the model to read its `references/` files relative to the skill directory (`skills/pi-prompt-sharpen/references/`), so keep the package layout intact after install.
 
 ## License
 

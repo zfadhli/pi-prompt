@@ -25,7 +25,7 @@ interface FixtureOptions {
 }
 
 const assets: PromptAssets = {
-  skill: '---\nname: sharpen\n---\n# Sharpen\n\nTurn rough into ready.',
+  skill: '---\nname: pi-prompt-sharpen\n---\n# Sharpen\n\nTurn rough into ready.',
   byTaskType: '# Per-class checklists',
   examples: '# Before / after',
 }
@@ -126,7 +126,7 @@ test('generation receives skill assets, rough prompt and model', async () => {
   assert.ok(input.systemPrompt.includes('Turn rough into ready.'))
   assert.ok(input.systemPrompt.includes('Per-class checklists'))
   assert.ok(input.systemPrompt.includes('Before / after'))
-  assert.ok(!input.systemPrompt.includes('name: sharpen'))
+  assert.ok(!input.systemPrompt.includes('name: pi-prompt-sharpen'))
   assert.equal(input.model, input.ctx.model)
 })
 
