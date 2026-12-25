@@ -9,7 +9,7 @@ Pi package that adds the `/prompt` command. It rewrites rough, rambling, or vagu
 - Upstream version: 1.4.0
 - Pinned commit: `2822de847a0c43c2dfc4e41f8c937d1f10bb1f28`
 
-Files under `skills/pi-prompt-sharpen/` come from that commit: the upstream body, references, and license are unchanged, while the internal asset frontmatter `name` is `pi-prompt-sharpen`. These assets are not registered as a Pi skill; the extension reads them as internal files.
+Files under `skills/sharpen/` are byte-identical to that pinned commit. They are not registered as a Pi skill; the extension loads them internally. `/prompt` is the only Pi command surface.
 
 ## Install
 
@@ -46,7 +46,7 @@ Flow:
 
 Running `/prompt` with no argument shows `Usage: /prompt <rough prompt>`.
 
-The extension loads the bundled `skills/pi-prompt-sharpen/` assets internally.
+The extension loads the bundled `skills/sharpen/` assets internally.
 `/prompt` is the only Pi command surface this package exposes.
 
 ## License

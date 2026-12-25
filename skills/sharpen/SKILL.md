@@ -1,5 +1,5 @@
 ---
-name: pi-prompt-sharpen
+name: sharpen
 description: Rewrite a rough, rambling, or vague request into a concise execution-ready prompt for an AI agent, for any kind of work — code, documents and PDFs, writing, data, research, design, media. Use when the user says "sharpen this", "optimize this prompt", "improve my prompt", "rewrite this prompt", "make this prompt better", or pastes a messy task description and asks how to phrase it for an AI agent.
 license: MIT
 ---

@@ -54,7 +54,7 @@ export function buildPromptGeneration({
       'You are applying the Sharpen skill bundled in full below. Follow its procedure and its output contract exactly: emit the sharpened prompt in one fenced code block with no explanation of what you changed, then one line offering to run it.',
       'The user message is the rough request to sharpen.',
       '',
-      '<skill name="pi-prompt-sharpen">',
+      '<skill name="sharpen">',
       stripFrontmatter(assets.skill).trim(),
       '</skill>',
       '',

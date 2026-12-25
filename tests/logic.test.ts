@@ -14,7 +14,7 @@ import {
 } from '../logic.ts'
 
 const assets: PromptAssets = {
-  skill: '---\nname: pi-prompt-sharpen\ndescription: d\n---\n\n# Sharpen\n\nTurn rough into ready.',
+  skill: '---\nname: sharpen\ndescription: d\n---\n\n# Sharpen\n\nTurn rough into ready.',
   byTaskType: '# Per-class checklists\n\nCode work bar.',
   examples: '# Before / after\n\nTwelve pairs.',
 }
@@ -38,7 +38,7 @@ test('buildPromptGeneration embeds skill without frontmatter, both references an
   assert.ok(systemPrompt.includes('applying the Sharpen skill'))
   assert.ok(systemPrompt.includes('# Sharpen'))
   assert.ok(systemPrompt.includes('Turn rough into ready.'))
-  assert.ok(!systemPrompt.includes('name: pi-prompt-sharpen'))
+  assert.ok(!systemPrompt.includes('name: sharpen'))
   assert.ok(systemPrompt.includes('<reference name="by-task-type">'))
   assert.ok(systemPrompt.includes('Per-class checklists'))
   assert.ok(systemPrompt.includes('<reference name="examples">'))

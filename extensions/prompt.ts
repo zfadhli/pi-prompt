@@ -1,7 +1,7 @@
 /**
  * /prompt extension - sharpen a rough prompt and open it for editing.
  *
- * Loads the bundled Sharpen skill (skills/pi-prompt-sharpen/SKILL.md plus its two
+ * Loads the bundled Sharpen skill (skills/sharpen/SKILL.md plus its two
  * reference files) into the generation system prompt, runs the rough prompt
  * through the active model inside an abortable BorderedLoader, extracts the
  * sharpened prompt from the fenced code block, and opens it in the editor
@@ -22,9 +22,9 @@ import { type PromptAssets, type PromptGenerationOutcome, promptResponseOutcome 
 
 async function loadAssets(): Promise<PromptAssets> {
   const [skill, byTaskType, examples] = await Promise.all([
-    readFile(new URL('../skills/pi-prompt-sharpen/SKILL.md', import.meta.url), 'utf8'),
-    readFile(new URL('../skills/pi-prompt-sharpen/references/by-task-type.md', import.meta.url), 'utf8'),
-    readFile(new URL('../skills/pi-prompt-sharpen/references/examples.md', import.meta.url), 'utf8'),
+    readFile(new URL('../skills/sharpen/SKILL.md', import.meta.url), 'utf8'),
+    readFile(new URL('../skills/sharpen/references/by-task-type.md', import.meta.url), 'utf8'),
+    readFile(new URL('../skills/sharpen/references/examples.md', import.meta.url), 'utf8'),
   ])
   return { skill, byTaskType, examples }
 }
